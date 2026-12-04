@@ -1,0 +1,12 @@
+{
+    "rust-analyzer.server.extraEnv": {
+        "RUSTUP_TOOLCHAIN": "esp"
+    },
+    "rust-analyzer.procMacro.server": "${userHome}/.rustup/toolchains/esp/libexec/rust-analyzer-proc-macro-srv",
+    "rust-analyzer.cargo.target": "xtensa-esp32-none-elf",
+    "rust-analyzer.cargo.extraArgs": [
+        "--release"
+    ],
+    "rust-analyzer.cargo.allTargets": false,
+    "rust-analyzer.check.allTargets": false
+}
