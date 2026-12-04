@@ -1,5 +1,8 @@
 # ESP32 clock
 
+
+![ESP32 clock](/assets/photo.jpg)
+
 A Rust clock for the original Xtensa ESP32 and an HT16K33 four-digit display.
 Wi-Fi provides NTP time synchronization and public-IP geolocation for the UTC
 offset and twilight-based brightness. The display shows `--:--` until both time
